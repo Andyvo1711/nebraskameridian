@@ -7,7 +7,7 @@ author: "Sarah Boone"
 authorRole: "Environment Reporter"
 category: "environment"
 location: "Central Nebraska"
-image: "https://images.unsplash.com/photo-1444464666168-49d633b86797?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1523875194681-bedd468c58bf?w=1600&q=80"
 featured: false
 breaking: false
 tags:

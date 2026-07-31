@@ -7,7 +7,7 @@ author: "Daniel Whitfield"
 authorRole: "Politics Reporter"
 category: "politics"
 location: "Omaha"
-image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -7,7 +7,7 @@ author: "Daniel Whitfield"
 authorRole: "Politics Reporter"
 category: "politics"
 location: "Rural Nebraska"
-image: "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=1600&q=80"
 featured: false
 breaking: false
 tags:

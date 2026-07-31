@@ -7,7 +7,7 @@ author: "Maria Reyes"
 authorRole: "Business Reporter"
 category: "business"
 location: "Central Nebraska"
-image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -7,7 +7,7 @@ author: "Marcus Deel"
 authorRole: "Contributing Columnist"
 category: "opinion"
 location: "Omaha"
-image: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=1600&q=80"
 featured: false
 breaking: false
 tags:

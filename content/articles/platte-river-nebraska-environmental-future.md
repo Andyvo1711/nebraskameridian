@@ -7,7 +7,7 @@ author: "Sarah Boone"
 authorRole: "Environment Reporter"
 category: "environment"
 location: "Platte Valley"
-image: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1600&q=80"
 featured: true
 breaking: false
 tags:

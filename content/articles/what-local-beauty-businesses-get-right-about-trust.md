@@ -7,7 +7,7 @@ author: "Renee Falk"
 authorRole: "Wellness Reporter"
 category: "opinion"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1519415510236-718bdfcd89c1?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1554797589-7241bb691973?w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -7,7 +7,7 @@ author: "Tom Hollis"
 authorRole: "Agriculture Reporter"
 category: "agriculture"
 location: "The Sandhills"
-image: "https://images.unsplash.com/photo-1516214104703-d870798883c5?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1494526585095-c41746248156?w=1600&q=80"
 featured: false
 breaking: false
 tags:

@@ -7,7 +7,7 @@ author: "Deborah Lindqvist"
 authorRole: "Guest Columnist"
 category: "opinion"
 location: "Rural Nebraska"
-image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1600&q=80"
 featured: false
 breaking: false
 tags:

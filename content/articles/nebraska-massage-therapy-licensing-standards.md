@@ -7,7 +7,7 @@ author: "Renee Falk"
 authorRole: "Wellness Reporter"
 category: "beauty-wellness"
 location: "Statewide"
-image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=1600&q=80"
 featured: false
 breaking: false
 tags:

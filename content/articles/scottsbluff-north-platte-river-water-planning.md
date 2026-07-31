@@ -7,7 +7,7 @@ author: "Sarah Boone"
 authorRole: "Environment Reporter"
 category: "environment"
 location: "Scottsbluff"
-image: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=1600&q=80"
 featured: false
 breaking: false
 tags:

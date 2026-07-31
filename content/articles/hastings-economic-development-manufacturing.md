@@ -7,7 +7,7 @@ author: "Maria Reyes"
 authorRole: "Business Reporter"
 category: "business"
 location: "Hastings"
-image: "https://images.unsplash.com/photo-1553413077-190dd305871c?w=1600&q=80"
+image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1600&q=80"
 featured: false
 breaking: false
 tags:
