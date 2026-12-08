@@ -8,7 +8,7 @@ export const SITE_NAME = "Nebraska Meridian";
 export const SITE_TAGLINE = "Where the Plains Meet the Future.";
 
 export function getSiteUrl(): string {
-  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000").replace(/\/+$/, "");
+  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "https://www.nebraskameridian.cloud").replace(/\/+$/, "");
 }
 
 interface BuildMetadataOptions {
