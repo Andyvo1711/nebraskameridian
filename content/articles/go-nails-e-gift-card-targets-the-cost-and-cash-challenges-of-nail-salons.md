@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-targets-the-cost-and-cash-challenges-of-nail-salons"
 excerpt: "Cash flow and costs are pressing for nail salons, and a digital gift card addresses both while supporting loyalty and new customer growth."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
