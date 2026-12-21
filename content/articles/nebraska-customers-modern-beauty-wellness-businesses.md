@@ -8,7 +8,7 @@ authorRole: "Wellness Reporter"
 category: "beauty-wellness"
 location: "Omaha"
 image: "https://images.unsplash.com/photo-1519415510236-718bdfcd89c1?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Beauty

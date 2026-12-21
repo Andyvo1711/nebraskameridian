@@ -8,7 +8,7 @@ authorRole: "Travel Editor"
 category: "travel"
 location: "The Sandhills"
 image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Sandhills

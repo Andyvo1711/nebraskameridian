@@ -8,7 +8,7 @@ authorRole: "Environment Reporter"
 category: "environment"
 location: "Platte Valley"
 image: "https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Platte River

@@ -8,7 +8,7 @@ authorRole: "Agriculture Reporter"
 category: "agriculture"
 location: "Platte Valley"
 image: "https://images.unsplash.com/photo-1500651230702-0e2d8a49d4ad?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Irrigation

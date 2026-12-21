@@ -49,5 +49,11 @@ export function compareByDateDesc<T extends { date: unknown }>(a: T, b: T): numb
 }
 
 export function sortArticlesByDate<T extends { date: unknown }>(articles: T[]): T[] {
-  return [...articles].sort(compareByDateDesc);
+  return [...articles].sort((a, b) => {
+    const byDate = compareByDateDesc(a, b);
+    if (byDate !== 0) return byDate;
+    const aSlug = (a as { slug?: string }).slug ?? "";
+    const bSlug = (b as { slug?: string }).slug ?? "";
+    return aSlug.localeCompare(bSlug);
+  });
 }

@@ -8,7 +8,7 @@ authorRole: "Business Reporter"
 category: "business"
 location: "Omaha"
 image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Omaha

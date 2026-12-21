@@ -7,7 +7,7 @@ author: "Nebraska Meridian Staff"
 category: "nebraska"
 location: "Statewide"
 image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Nebraska

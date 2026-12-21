@@ -8,7 +8,7 @@ authorRole: "Technology Reporter"
 category: "technology"
 location: "Eastern Nebraska"
 image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Data Centers

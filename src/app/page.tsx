@@ -4,6 +4,7 @@ import {
   getLatestArticles,
 } from "@/lib/articles";
 import { getAllLocations } from "@/lib/locations";
+import { sortArticlesByDate } from "@/lib/dates";
 import type { Article } from "@/types/article";
 import HorizonSplash from "@/components/HorizonSplash";
 import HorizonStatement from "@/components/HorizonStatement";
@@ -60,13 +61,13 @@ export default function HomePage() {
   const cultureArticles = getArticlesByCategory("culture");
   const opinionArticles = getArticlesByCategory("opinion");
 
-  const regionalPool = getAllLocations()
+  const regionalPool = sortArticlesByDate(getAllLocations()
     .flatMap((location) => getArticlesByLocation(location.slug))
-    .filter((article, index, all) => all.findIndex((a) => a.slug === article.slug) === index);
+    .filter((article, index, all) => all.findIndex((a) => a.slug === article.slug) === index));
   const [routeFeatured, ...routeRest] = regionalPool.length > 0 ? regionalPool : nebraskaArticles;
   const routeReports = routeRest.slice(0, 5);
 
-  const cityFeatures = getCityArticles(6);
+  const cityFeatures = sortArticlesByDate(getCityArticles(6));
   const [cityFeatured, ...cityRest] = cityFeatures;
 
   const exchangeSupporting = [businessArticles[1], agricultureArticles[1], technologyArticles[1]].filter(

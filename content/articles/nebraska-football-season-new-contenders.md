@@ -8,7 +8,7 @@ authorRole: "Sports Reporter"
 category: "sports"
 location: "Lincoln"
 image: "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=1600&q=80"
-featured: true
+featured: false
 breaking: false
 tags:
   - Nebraska Football
