@@ -5,7 +5,7 @@ excerpt: "No. 21 Nebraska shot its way past the Mountaineers, and Braden Frager 
 date: "2026-12-17"
 category: "sports"
 location: "Lincoln"
-image: "/images/nebraska-basketball-game.jpg"
+image: "/images/src-huskers-set-school-record-with-22-three-pointers-i.jpg"
 featured: false
 breaking: false
 tags:
@@ -31,4 +31,4 @@ Nebraska enters this winter after a school-record 28 wins and a Sweet 16 appeara
 
 *Reporting based on coverage by Huskers.com and WOWT.*
 
-*Photo: Marc-Gregor Campredon, CC BY-SA 2.0, Wikimedia Commons.*
+*Photo: Nebraska Athletics.*

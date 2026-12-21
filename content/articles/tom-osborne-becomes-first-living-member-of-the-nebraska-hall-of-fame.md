@@ -5,7 +5,7 @@ excerpt: "The former Husker coach, youth advocate and congressman was inducted a
 date: "2026-09-18"
 category: "culture"
 location: "Lincoln"
-image: "/images/capitol-buffalo.jpg"
+image: "/images/src-tom-osborne-becomes-first-living-member-of-the-neb.jpg"
 featured: false
 breaking: false
 tags:
@@ -30,4 +30,4 @@ Artist Matthew Placzek also spoke at the ceremony. For a figure who won three na
 
 *Reporting based on coverage by WOWT and Nebraska Public Media.*
 
-*Photo: Peter K., CC BY-SA 3.0, Wikimedia Commons.*
+*Photo: WOWT.*

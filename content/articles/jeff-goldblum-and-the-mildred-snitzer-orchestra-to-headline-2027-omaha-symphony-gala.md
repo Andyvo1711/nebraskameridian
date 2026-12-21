@@ -5,7 +5,7 @@ excerpt: "The April 20 concert at the Holland Performing Arts Center will featur
 date: "2026-11-09"
 category: "culture"
 location: "Omaha"
-image: "/images/holland-performing-arts-center.jpg"
+image: "/images/src-jeff-goldblum-and-the-mildred-snitzer-orchestra-to.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ The announcement came as the symphony's season was already underway, with fall p
 
 *Reporting based on coverage by WOWT and the Omaha Symphony.*
 
-*Photo: WiinterU, CC0, Wikimedia Commons.*
+*Photo: WOWT.*

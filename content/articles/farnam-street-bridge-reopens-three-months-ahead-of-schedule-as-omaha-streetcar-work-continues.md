@@ -5,7 +5,7 @@ excerpt: "The I-480 bridge, closed since January to prepare for the streetcar, r
 date: "2026-09-24"
 category: "nebraska"
 location: "Omaha"
-image: "/images/gene-leahy-mall.jpg"
+image: "/images/src-farnam-street-bridge-reopens-three-months-ahead-of.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ With the bridge open, attention turns to the track work itself, which will deter
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: JNOJ1423, CC BY 4.0 (downtown Omaha, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

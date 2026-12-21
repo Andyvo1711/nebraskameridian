@@ -5,7 +5,7 @@ excerpt: "Anthony Colandrea threw for three touchdowns as Nebraska beat Ohio Sta
 date: "2026-11-21"
 category: "sports"
 location: "Lincoln"
-image: "/images/memorial-stadium.jpg"
+image: "/images/src-huskers-end-31-game-losing-streak-against-top-25-t.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ The victory was Nebraska's first over a Top 25 team since a 35-32 win over Orego
 
 *Reporting based on coverage by WOWT and The Associated Press.*
 
-*Photo: Quintin Soloviev, CC BY 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

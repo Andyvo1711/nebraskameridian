@@ -5,7 +5,7 @@ excerpt: "The LES-powered fundraiser runs through Dec. 30, and chief operating o
 date: "2026-12-04"
 category: "travel"
 location: "Lincoln"
-image: "/images/lincoln-childrens-zoo.jpg"
+image: "/images/src-lincoln-childrens-zoo-lights-offers-choreographed-.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ The Lincoln event is one of several zoo and garden lights shows around the state
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Hanyou23, CC BY-SA 4.0 (Lincoln Children's Zoo entrance, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

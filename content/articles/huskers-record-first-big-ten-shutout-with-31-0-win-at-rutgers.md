@@ -4,7 +4,7 @@ slug: "huskers-record-first-big-ten-shutout-with-31-0-win-at-rutgers"
 excerpt: "Nebraska snapped a four-game losing streak and shut out a conference opponent for the first time since joining the Big Ten in 2011."
 date: "2026-11-14"
 category: "sports"
-image: "/images/rutgers-stadium.jpg"
+image: "/images/src-huskers-record-first-big-ten-shutout-with-31-0-win.jpg"
 featured: false
 breaking: false
 tags:
@@ -31,4 +31,4 @@ The win lifted the mood in Lincoln ahead of a home game against Ohio State the f
 
 *Reporting based on coverage by WOWT and Nebraska Athletics.*
 
-*Photo: Spc. Seth Cohen, public domain, Wikimedia Commons.*
+*Photo: WOWT.*

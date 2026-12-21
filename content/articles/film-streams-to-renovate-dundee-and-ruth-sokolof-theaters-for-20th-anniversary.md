@@ -5,7 +5,7 @@ excerpt: "Work begins at the 100-year-old Dundee Theater in January; both Omaha 
 date: "2026-11-19"
 category: "culture"
 location: "Omaha"
-image: "/images/dundee-omaha.jpg"
+image: "/images/src-film-streams-to-renovate-dundee-and-ruth-sokolof-t.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ Film Streams' mission is to promote independent film. In October, Paramount Skyd
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Dmartin969, public domain (Dundee neighborhood, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

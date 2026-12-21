@@ -4,7 +4,7 @@ slug: "nebraska-farm-bureau-backs-bipartisan-farm-bill-draft-with-year-round-e15
 excerpt: "The draft would add $25 million a year through 2031 for rural broadband, and Rep. Mike Flood says a House vote is coming soon."
 date: "2026-12-09"
 category: "agriculture"
-image: "/images/lushton-grain-elevator.jpg"
+image: "/images/src-nebraska-farm-bureau-backs-bipartisan-farm-bill-dr.jpg"
 featured: false
 breaking: false
 tags:
@@ -33,4 +33,4 @@ U.S. Rep. Mike Flood, R-Neb., said in a social media post that House leadership 
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Ammodramus, CC0, Wikimedia Commons.*
+*Photo: WOWT.*

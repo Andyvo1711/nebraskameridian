@@ -5,7 +5,7 @@ excerpt: "Advocates warn the NTIA's model agreement could weaken accountability 
 date: "2026-11-29"
 category: "technology"
 location: "Rural Nebraska"
-image: "/images/sandhills-alkaline-lakes.jpg"
+image: "/images/src-nebraska-weighs-response-to-new-federal-satellite-.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ Later reporting said the state's tentative plan was to not sign the model agreem
 
 *Reporting based on coverage by the Nebraska Examiner and WOWT.*
 
-*Photo: Z3lvs, CC0, Wikimedia Commons.*
+*Photo: WOWT / Nebraska Examiner.*

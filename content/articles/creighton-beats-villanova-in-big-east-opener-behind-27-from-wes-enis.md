@@ -5,7 +5,7 @@ excerpt: "The Bluejays improved to 10-3 with an 86-77 win, with their next games
 date: "2026-12-19"
 category: "sports"
 location: "Omaha"
-image: "/images/creighton-big-east-game.jpg"
+image: "/images/src-creighton-beats-villanova-in-big-east-opener-behin.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ A nine-point conference win over a familiar Big East opponent gives Huss an enco
 
 *Reporting based on coverage by Creighton Athletics.*
 
-*Photo: Skinzfan23, CC BY-SA 3.0, Wikimedia Commons.*
+*Photo: Creighton Athletics.*

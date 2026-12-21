@@ -5,7 +5,7 @@ excerpt: "The tradition kicked off six weeks of holiday programming, including c
 date: "2026-11-28"
 category: "culture"
 location: "Omaha"
-image: "/images/durham-museum-union-station.jpg"
+image: "/images/src-durham-museum-marks-51st-christmas-tree-lighting-a.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ The museum also brought back "White Christmas: The Exhibition," which draws on t
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Tony Webster, CC BY 2.0, Wikimedia Commons.*
+*Photo: WOWT.*

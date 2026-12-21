@@ -4,7 +4,7 @@ slug: "federal-disaster-declaration-approved-for-eight-nebraska-counties-after-m
 excerpt: "Public assistance will be available in Buffalo, Fillmore, Gage, Howard, Jefferson, Nemaha, Thayer and Thurston counties, where damage now exceeds $4.9 million."
 date: "2026-08-04"
 category: "environment"
-image: "/images/supercell-nebraska.jpg"
+image: "/images/src-federal-disaster-declaration-approved-for-eight-ne.jpg"
 featured: false
 breaking: false
 tags:
@@ -33,4 +33,4 @@ The declaration covers eligible work tied to the May 15-18 storms specifically. 
 
 *Reporting based on coverage by WOWT and the governor's office.*
 
-*Photo: Hanyou23, CC BY-SA 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

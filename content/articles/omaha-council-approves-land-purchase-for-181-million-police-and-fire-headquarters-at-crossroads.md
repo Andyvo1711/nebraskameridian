@@ -5,7 +5,7 @@ excerpt: "The 3-acre site will house about 300 personnel when the bond-funded ad
 date: "2026-12-08"
 category: "nebraska"
 location: "Omaha"
-image: "/images/crossroads-mall-omaha.jpg"
+image: "/images/src-omaha-council-approves-land-purchase-for-181-milli.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ The site is the former Crossroads Mall area at 72nd and Dodge streets, a redevel
 
 *Reporting based on coverage by WOWT and KETV.*
 
-*Photo: MistressCourtney, CC BY 3.0 (former Crossroads Mall, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

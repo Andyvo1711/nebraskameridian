@@ -5,7 +5,7 @@ excerpt: "The retiring congressman blamed voter anger over tariffs, chaos and th
 date: "2026-11-05"
 category: "politics"
 location: "Omaha"
-image: "/images/omaha-skyline.jpg"
+image: "/images/src-bacon-says-trump-was-on-the-ballot-after-republica.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ The seat, which Bacon first won in 2016, became open when he decided not to seek
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Hurstbergn, CC0, Wikimedia Commons.*
+*Photo: WOWT.*

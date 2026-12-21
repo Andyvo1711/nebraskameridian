@@ -4,7 +4,7 @@ slug: "ricketts-defeats-dan-osborn-to-win-first-full-term-in-us-senate"
 excerpt: "The Republican senator won about 50 percent of the vote against independent Dan Osborn, who ran without a Democrat on the general election ballot."
 date: "2026-11-04"
 category: "politics"
-image: "/images/lincoln-state-capitol.jpg"
+image: "/images/src-ricketts-defeats-dan-osborn-to-win-first-full-term.jpg"
 featured: false
 breaking: false
 tags:
@@ -33,4 +33,4 @@ The race drew attention because of Osborn's independent path and the unusual arr
 
 *Reporting based on coverage by The Associated Press and Ballotpedia.*
 
-*Photo: Julia, CC BY 2.0, Wikimedia Commons.*
+*Photo: Associated Press / Gray News.*

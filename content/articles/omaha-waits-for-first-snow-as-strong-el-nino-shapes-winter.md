@@ -5,7 +5,7 @@ excerpt: "Omaha is in fifth place for the latest first snowfall on record, while
 date: "2026-12-20"
 category: "environment"
 location: "Omaha"
-image: "/images/omaha-skyline.jpg"
+image: "/images/src-omaha-waits-for-first-snow-as-strong-el-nino-shape.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ For now, residents are enjoying a mild stretch, but meteorologists say winter in
 
 *Reporting based on coverage by WOWT and KETV.*
 
-*Photo: Hurstbergn, CC0, Wikimedia Commons.*
+*Photo: WOWT.*

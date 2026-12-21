@@ -5,7 +5,7 @@ excerpt: "The 30-year-old mayor-elect says he will push transparency, a façade 
 date: "2026-11-06"
 category: "politics"
 location: "Bellevue"
-image: "/images/bellevue-sarpy-county.jpg"
+image: "/images/src-political-newcomer-kevin-pflager-defeats-bellevue-.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ Pflager is a registered Democrat, but he said he would not credit the national b
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Jared Winkler, CC BY 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

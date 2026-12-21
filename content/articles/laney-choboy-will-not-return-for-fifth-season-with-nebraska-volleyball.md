@@ -5,7 +5,7 @@ excerpt: "The senior libero, who finished with 945 digs in 138 matches, said she
 date: "2026-12-17"
 category: "sports"
 location: "Lincoln"
-image: "/images/devaney-center-entrance.jpg"
+image: "/images/src-laney-choboy-will-not-return-for-fifth-season-with.jpg"
 featured: false
 breaking: false
 tags:
@@ -29,4 +29,4 @@ For Coach Dani Busboom Kelly, the retention picture will shape the roster she bu
 
 *Reporting based on coverage by WOWT and KLKN-TV.*
 
-*Photo: HuskerPower, CC0, Wikimedia Commons.*
+*Photo: WOWT.*

@@ -5,7 +5,7 @@ excerpt: "Visitors pay $10 to feed and pet Gilligan, Red, Buddy, Tobias, Mishael
 date: "2026-12-18"
 category: "travel"
 location: "Central Nebraska"
-image: "/images/domesticated-reindeer.jpg"
+image: "/images/src-six-reindeer-at-central-nebraska-farm-help-power-t.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ The Worms Christmas Light Show began with a display owned by Roger Libby, which 
 
 *Reporting based on coverage by WOWT and KOLN.*
 
-*Photo: Ida Brennodden, CC BY 4.0 (domesticated reindeer, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

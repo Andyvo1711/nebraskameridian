@@ -5,7 +5,7 @@ excerpt: "Officials confirmed 300 flu cases in October and 79 in the first week 
 date: "2026-11-12"
 category: "beauty-wellness"
 location: "Omaha"
-image: "/images/unmc-hospital.jpg"
+image: "/images/src-douglas-county-reports-highest-october-flu-count-i.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ While 300 October cases is high for the month, counts often rise sharply later i
 
 *Reporting based on coverage by KETV.*
 
-*Photo: Tony Webster, CC BY 2.0, Wikimedia Commons.*
+*Photo: KETV.*

@@ -5,7 +5,7 @@ excerpt: "City planners say the label would encourage affordable housing and all
 date: "2026-11-09"
 category: "politics"
 location: "Omaha"
-image: "/images/omaha-skyline-council-bluffs.jpg"
+image: "/images/src-omaha-council-weighs-extremely-blighted-designatio.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ Opponents also worry about the long-term effect on taxpayers. Doug Kagan, presid
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: SounderBruce, CC BY-SA 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

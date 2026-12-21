@@ -4,7 +4,7 @@ slug: "nebraska-lawmakers-study-maternal-mental-health-gaps-after-c-minus-on-rep
 excerpt: "Sen. Ashlei Spivey shared her own postpartum experience as advocates told the Health and Human Services Committee that families often drive 40 miles or more for care."
 date: "2026-09-17"
 category: "beauty-wellness"
-image: "/images/lincoln-state-capitol.jpg"
+image: "/images/src-nebraska-lawmakers-study-maternal-mental-health-ga.jpg"
 featured: false
 breaking: false
 tags:
@@ -33,4 +33,4 @@ She highlighted a new partnership among I Be Black Girl, Nebraska Medicine and U
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Julia, CC BY 2.0, Wikimedia Commons.*
+*Photo: WOWT.*

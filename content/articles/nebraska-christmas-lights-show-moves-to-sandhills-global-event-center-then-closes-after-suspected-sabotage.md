@@ -5,7 +5,7 @@ excerpt: "The Lincoln display switched to a walk-through format this year; organ
 date: "2026-11-24"
 category: "travel"
 location: "Lincoln"
-image: "/images/omaha-christmas-lights.jpg"
+image: "/images/src-nebraska-christmas-lights-show-moves-to-sandhills-.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ The disruption was a reminder of how many light displays now compete for holiday
 
 *Reporting based on coverage by WOWT and KOLN.*
 
-*Photo: Skinzfan23, public domain (holiday lights in Omaha, file photo), Wikimedia Commons.*
+*Photo: WOWT / KOLN.*

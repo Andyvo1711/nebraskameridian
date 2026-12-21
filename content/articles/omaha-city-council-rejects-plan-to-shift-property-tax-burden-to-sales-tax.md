@@ -5,7 +5,7 @@ excerpt: "The 3-4 vote fell short of the five needed after Mayor John Ewing warn
 date: "2026-08-25"
 category: "politics"
 location: "Omaha"
-image: "/images/omaha-downtown-street.jpg"
+image: "/images/src-omaha-city-council-rejects-plan-to-shift-property-.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ For Omaha residents, the practical result is that the current levy stands. The E
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: JonClee86, CC BY-SA 3.0, Wikimedia Commons.*
+*Photo: WOWT.*

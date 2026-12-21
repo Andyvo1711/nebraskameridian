@@ -5,7 +5,7 @@ excerpt: "The city passed one of the state's first data center zoning ordinances
 date: "2026-09-08"
 category: "technology"
 location: "Kearney"
-image: "/images/kearney-archway.jpg"
+image: "/images/src-kearney-weighs-368-megawatt-data-center-campus-as-.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ Others see the project as the payoff of years of courting the industry. Engineer
 
 *Reporting based on coverage by the Flatwater Free Press and WOWT.*
 
-*Photo: Rochkind, CC BY-SA 4.0, Wikimedia Commons.*
+*Photo: WOWT / Flatwater Free Press.*

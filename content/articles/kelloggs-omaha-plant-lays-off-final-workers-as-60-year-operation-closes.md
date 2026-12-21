@@ -5,7 +5,7 @@ excerpt: "About 450 employees lost their jobs as production ended at the southwe
 date: "2026-08-18"
 category: "business"
 location: "Omaha"
-image: "/images/omaha-downtown-street.jpg"
+image: "/images/src-kelloggs-omaha-plant-lays-off-final-workers-as-60-.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ For the roughly 450 employees affected, the severance payments and the long noti
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: JonClee86, CC BY-SA 3.0 (Omaha street scene, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

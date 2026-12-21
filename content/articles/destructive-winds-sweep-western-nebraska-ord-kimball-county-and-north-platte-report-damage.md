@@ -5,7 +5,7 @@ excerpt: "August storms produced gusts of 90 mph or more in several communities,
 date: "2026-08-28"
 category: "environment"
 location: "Western Nebraska"
-image: "/images/supercell-nebraska.jpg"
+image: "/images/src-destructive-winds-sweep-western-nebraska-ord-kimba.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ The storms followed an Aug. 11 supercell that produced giant hail and extreme wi
 
 *Reporting based on coverage by WOWT, KNOP and the National Weather Service.*
 
-*Photo: Hanyou23, CC BY-SA 4.0, Wikimedia Commons.*
+*Photo: WOWT / KNOP.*

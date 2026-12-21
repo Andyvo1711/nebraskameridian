@@ -4,7 +4,7 @@ slug: "nebraska-women-beat-previously-unbeaten-cal-77-49-at-chase-center"
 excerpt: "Britt Prince scored 21 and Natalie Potts added 19 points, six rebounds and two blocks as the Huskers improved to 11-1."
 date: "2026-12-20"
 category: "sports"
-image: "/images/devaney-center-entrance.jpg"
+image: "/images/src-nebraska-women-beat-previously-unbeaten-cal-77-49-.jpg"
 featured: false
 breaking: false
 tags:
@@ -30,4 +30,4 @@ With non-conference play wrapping up, the Huskers turn their attention to the Bi
 
 *Reporting based on coverage by Huskers.com.*
 
-*Photo: HuskerPower, CC0 (Devaney Center, file photo), Wikimedia Commons.*
+*Photo: Nebraska Athletics.*

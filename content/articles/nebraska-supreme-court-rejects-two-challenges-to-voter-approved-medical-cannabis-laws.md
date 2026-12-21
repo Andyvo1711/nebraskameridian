@@ -5,7 +5,7 @@ excerpt: "In back-to-back unanimous rulings in September, justices upheld the 20
 date: "2026-09-11"
 category: "politics"
 location: "Lincoln"
-image: "/images/capitol-lincoln-wide.jpg"
+image: "/images/src-nebraska-supreme-court-rejects-two-challenges-to-v.jpg"
 featured: false
 breaking: false
 tags:
@@ -31,4 +31,4 @@ The Medical Cannabis Commission has licensed four cultivators and is rewriting i
 
 *Reporting based on coverage by WOWT and the Nebraska Examiner.*
 
-*Photo: Nanilluc, CC BY-SA 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

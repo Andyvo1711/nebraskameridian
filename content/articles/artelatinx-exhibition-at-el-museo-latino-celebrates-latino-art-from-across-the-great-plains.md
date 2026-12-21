@@ -5,7 +5,7 @@ excerpt: "The biennial show, titled Aqui Estamos y No Nos Vamos, is organized by
 date: "2026-10-15"
 category: "culture"
 location: "Omaha"
-image: "/images/omaha-skyline-council-bluffs.jpg"
+image: "/images/src-artelatinx-exhibition-at-el-museo-latino-celebrate.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ According to the U.S. Census Bureau, more than 16 percent of Omaha's population 
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: SounderBruce, CC BY-SA 4.0 (Omaha, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

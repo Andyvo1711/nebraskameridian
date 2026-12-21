@@ -5,7 +5,7 @@ excerpt: "The Berkshire Hathaway-owned jeweler expanded its storefront and redes
 date: "2026-11-06"
 category: "business"
 location: "Omaha"
-image: "/images/borsheims-omaha.jpg"
+image: "/images/src-borsheims-unveils-redesigned-omaha-flagship-in-fir.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ The renovation by two Omaha-based firms keeps much of the work local. HDR, a nat
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: BorsheimsJewelry, CC BY 2.0, Wikimedia Commons.*
+*Photo: WOWT.*

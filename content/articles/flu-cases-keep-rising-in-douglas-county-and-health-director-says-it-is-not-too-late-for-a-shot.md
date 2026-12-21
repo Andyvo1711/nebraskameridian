@@ -5,7 +5,7 @@ excerpt: "More than 280 cases were reported in one week, up from 190 the week be
 date: "2026-12-11"
 category: "beauty-wellness"
 location: "Omaha"
-image: "/images/nebraska-medical-center-er.jpg"
+image: "/images/src-flu-cases-keep-rising-in-douglas-county-and-health.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ For people in high-risk groups who develop signs of respiratory illness such as 
 
 *Reporting based on coverage by KETV.*
 
-*Photo: Tony Webster, CC BY 2.0, Wikimedia Commons.*
+*Photo: KETV.*

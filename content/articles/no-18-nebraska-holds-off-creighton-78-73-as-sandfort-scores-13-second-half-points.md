@@ -5,7 +5,7 @@ excerpt: "The Huskers trailed 37-36 at halftime, built a 12-point lead and survi
 date: "2026-12-05"
 category: "sports"
 location: "Omaha"
-image: "/images/creighton-basketball-game.jpg"
+image: "/images/src-no-18-nebraska-holds-off-creighton-78-73-as-sandfo.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ Nebraska coach Fred Hoiberg, the 2026 AP National Coach of the Year, now takes a
 
 *Reporting based on coverage by Huskers.com and Creighton Athletics.*
 
-*Photo: MGoBlog, CC BY-SA 2.0, Wikimedia Commons.*
+*Photo: Nebraska Athletics.*

@@ -5,7 +5,7 @@ excerpt: "Dozens of customers showed up at closed branches on a holiday weekend;
 date: "2026-09-08"
 category: "business"
 location: "Omaha"
-image: "/images/omaha-downtown.jpg"
+image: "/images/src-omaha-bmo-customers-report-zero-balances-after-138.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ First Citizens said it assumed about $5 billion in deposits and $650 million in 
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: WiinterU, CC0 (Omaha skyline, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

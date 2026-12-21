@@ -5,7 +5,7 @@ excerpt: "The governor says his reelection is a mandate for property tax reform 
 date: "2026-11-06"
 category: "politics"
 location: "Lincoln"
-image: "/images/nebraska-state-capitol.jpg"
+image: "/images/src-pillen-wins-second-term-and-lays-out-cap-cover-cut.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ Pillen promoted a federal scholarship tax credit that begins in 2027, which allo
 
 *Reporting based on coverage by WOWT and the Nebraska Examiner.*
 
-*Photo: Hurstbergn, CC BY 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

@@ -5,7 +5,7 @@ excerpt: "The Nebraska coach spent eight minutes assessing a season he says is j
 date: "2026-10-19"
 category: "sports"
 location: "Lincoln"
-image: "/images/memorial-stadium-entrance.jpg"
+image: "/images/src-rhule-takes-blame-after-huskers-blow-fourth-quarte.jpg"
 featured: false
 breaking: false
 tags:
@@ -31,4 +31,4 @@ The Huskers were on a bye week and returned to action on Oct. 31 against Washing
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: GassDaddy69, CC BY-SA 4.0, Wikimedia Commons.*
+*Photo: WOWT.*

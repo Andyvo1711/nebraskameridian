@@ -4,7 +4,7 @@ slug: "nebraska-snapshot-nearly-one-in-three-nebraskans-regularly-feel-nervous"
 excerpt: "A UNL survey finds 29 percent feel nervous some to all of the time, with younger adults, lower-income residents and people of color reporting more distress."
 date: "2026-12-03"
 category: "beauty-wellness"
-image: "/images/lincoln-haymarket-aerial.jpg"
+image: "/images/src-nebraska-snapshot-nearly-one-in-three-nebraskans-r.jpg"
 featured: false
 breaking: false
 tags:
@@ -35,4 +35,4 @@ The Snapshot series draws on an annual statewide survey of Nebraska adults. Prev
 
 *Reporting based on coverage by Nebraska Today and WOWT.*
 
-*Photo: Hanyou23, CC BY-SA 4.0 (Lincoln, file photo), Wikimedia Commons.*
+*Photo: WOWT / Nebraska Today.*

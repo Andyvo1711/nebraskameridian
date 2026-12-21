@@ -5,7 +5,7 @@ excerpt: "The 2002 Creighton graduate won his debut as head coach, 76-61, after 
 date: "2026-11-02"
 category: "sports"
 location: "Omaha"
-image: "/images/creighton-basketball-game.jpg"
+image: "/images/src-alan-huss-era-opens-at-creighton-with-win-over-kan.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ For fans at CHI Health Center Omaha, the opening night represented a transition 
 
 *Reporting based on coverage by Creighton Athletics.*
 
-*Photo: MGoBlog, CC BY-SA 2.0, Wikimedia Commons.*
+*Photo: Creighton Athletics.*

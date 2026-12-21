@@ -5,7 +5,7 @@ excerpt: "Powell defeated Republican Brinker Harding in the open race to succeed
 date: "2026-11-04"
 category: "politics"
 location: "Omaha"
-image: "/images/omaha-downtown.jpg"
+image: "/images/src-denise-powell-wins-nebraska-2nd-district-flipping-.jpg"
 featured: false
 breaking: false
 tags:
@@ -32,4 +32,4 @@ For Democrats, a win in the 2nd District is one of the bright spots in a year in
 
 *Reporting based on coverage by WOWT, NPR and Ballotpedia.*
 
-*Photo: WiinterU, CC0, Wikimedia Commons.*
+*Photo: WOWT.*

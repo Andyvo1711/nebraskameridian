@@ -5,7 +5,7 @@ excerpt: "The nonprofit says demand for case management services at its Industri
 date: "2026-08-25"
 category: "nebraska"
 location: "Omaha"
-image: "/images/above-west-omaha.jpg"
+image: "/images/src-heartland-hope-mission-opens-disaster-response-cen.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ For families facing the aftermath of a house fire, a tornado or a sudden loss of
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Collinulness, CC BY-SA 3.0, Wikimedia Commons.*
+*Photo: WOWT.*

@@ -5,7 +5,7 @@ excerpt: "The after-hours holiday event runs through Jan. 10 with lanterns, cook
 date: "2026-11-18"
 category: "travel"
 location: "Omaha"
-image: "/images/henry-doorly-zoo.jpg"
+image: "/images/src-zoolightful-opens-at-omahas-henry-doorly-zoo-with-.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ For visitors from outside the metro, the zoo makes an easy anchor for a December
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Cburnett, CC BY-SA 3.0, Wikimedia Commons.*
+*Photo: WOWT.*

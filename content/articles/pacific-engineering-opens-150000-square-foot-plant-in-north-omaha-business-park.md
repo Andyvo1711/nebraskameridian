@@ -5,7 +5,7 @@ excerpt: "The defense manufacturer, first tenant of the city's airport business 
 date: "2026-10-21"
 category: "business"
 location: "Omaha"
-image: "/images/eppley-airfield-omaha.jpg"
+image: "/images/src-pacific-engineering-opens-150000-square-foot-plant.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ The opening gives North Omaha a visible example of how public investment can be 
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Antony-22, CC BY-SA 4.0 (Eppley Airfield, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

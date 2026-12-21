@@ -5,7 +5,7 @@ excerpt: "Opponents delivered 1,419 signatures, and a lawyer for neighbors says 
 date: "2026-12-16"
 category: "nebraska"
 location: "Omaha"
-image: "/images/omaha-downtown-street.jpg"
+image: "/images/src-omaha-council-approves-center-mall-redevelopment-d.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ The council vote does not itself approve any TIF financing. Lockwood must still 
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: JonClee86, CC BY-SA 3.0 (Omaha street scene, file photo), Wikimedia Commons.*
+*Photo: WOWT.*

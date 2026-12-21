@@ -4,7 +4,7 @@ slug: "nebraska-volleyball-opens-2026-ranked-no-1-with-sweep-of-unlv-in-las-vega
 excerpt: "The Huskers took the court at T-Mobile Arena for the Players Era Showcase and won 25-18, 25-15, 25-16."
 date: "2026-08-29"
 category: "sports"
-image: "/images/volleyball-memorial-stadium.jpg"
+image: "/images/src-nebraska-volleyball-opens-2026-ranked-no-1-with-sw.jpg"
 featured: false
 breaking: false
 tags:
@@ -30,4 +30,4 @@ For Nebraska, the opening result was another step toward a goal the program has 
 
 *Reporting based on coverage by WOWT and Nebraska Athletics.*
 
-*Photo: The National Guard, public domain, Wikimedia Commons.*
+*Photo: Nebraska Athletics.*

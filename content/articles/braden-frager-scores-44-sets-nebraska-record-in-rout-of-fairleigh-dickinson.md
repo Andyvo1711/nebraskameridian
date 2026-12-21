@@ -5,7 +5,7 @@ excerpt: "The Lincoln native hit 12 three-pointers, a Big Ten single-game record
 date: "2026-12-20"
 category: "sports"
 location: "Lincoln"
-image: "/images/pinnacle-bank-arena.jpg"
+image: "/images/src-braden-frager-scores-44-sets-nebraska-record-in-ro.jpg"
 featured: false
 breaking: false
 tags:
@@ -31,4 +31,4 @@ Nebraska is off until Wednesday, Dec. 30, when it returns home to face New Haven
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: Tony Webster, CC BY 2.0, Wikimedia Commons.*
+*Photo: WOWT.*

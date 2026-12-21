@@ -5,7 +5,7 @@ excerpt: "The top-ranked Huskers held an 11-9 lead in the fifth set before Penn 
 date: "2026-12-14"
 category: "sports"
 location: "Lincoln"
-image: "/images/devaney-volleyball.jpg"
+image: "/images/src-nebraska-volleyball-season-ends-in-regional-final-.jpg"
 featured: false
 breaking: false
 tags:
@@ -36,4 +36,4 @@ Coach Dani Busboom Kelly's team had swept Penn State earlier in the season on Oc
 
 *Reporting based on coverage by KLKN-TV and KETV.*
 
-*Photo: HuntingtonPHOTOS, CC BY 2.0, Wikimedia Commons.*
+*Photo: KLKN-TV.*
