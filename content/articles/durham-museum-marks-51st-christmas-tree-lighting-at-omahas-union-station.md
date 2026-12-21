@@ -5,7 +5,7 @@ excerpt: "The tradition kicked off six weeks of holiday programming, including c
 date: "2026-11-28"
 category: "culture"
 location: "Omaha"
-image: "/images/src-durham-museum-marks-51st-christmas-tree-lighting-a.jpg"
+image: "/images/durham-museum-christmas-tree.jpg"
 featured: false
 breaking: false
 tags:
@@ -34,4 +34,4 @@ The museum also brought back "White Christmas: The Exhibition," which draws on t
 
 *Reporting based on coverage by WOWT.*
 
-*Photo: WOWT.*
+*Photo: Christmas tree in the Great Hall of the Durham Museum, Omaha.*
