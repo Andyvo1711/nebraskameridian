@@ -6,7 +6,7 @@ date: "2026-08-20"
 category: "environment"
 location: "Platte Valley"
 image: "/images/sandhill-cranes-platte.jpg"
-featured: false
+featured: true
 breaking: false
 tags:
   - Sandhill Cranes

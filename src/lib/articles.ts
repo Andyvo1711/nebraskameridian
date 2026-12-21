@@ -90,7 +90,9 @@ export function getArticleBySlug(slug: string): Article | null {
 }
 
 export function getArticlesByCategory(category: Category): Article[] {
-  return getAllArticles().filter((article) => article.category === category);
+  const inCategory = getAllArticles().filter((article) => article.category === category);
+  // An article marked `featured: true` is pinned as the lead of its category; the rest stay in date order.
+  return [...inCategory.filter((a) => a.featured), ...inCategory.filter((a) => !a.featured)];
 }
 
 export function getArticlesByLocation(locationSlug: string): Article[] {
