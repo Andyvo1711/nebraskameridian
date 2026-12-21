@@ -1,6 +1,5 @@
-import { getArticlesByCategory } from "@/lib/articles";
-import type { Article } from "@/types/article";
-import HorizonSplash from "@/components/HorizonSplash";
+import { getArticlesByCategory as getCategoryArticles, getFeaturedArticles } from "@/lib/articles";
+import type { Article, Category } from "@/types/article";import HorizonSplash from "@/components/HorizonSplash";
 import HorizonStatement from "@/components/HorizonStatement";
 import FirstLight from "@/components/FirstLight";
 import PlatteSection from "@/components/PlatteSection";
@@ -16,8 +15,13 @@ import Newsletter from "@/components/Newsletter";
 
 export default function HomePage() {
   // Every section draws only from its own category, so no story appears twice on the page.
+  // The pinned (featured) story leads First Light; it is removed from its own section so it is not shown twice.
+  const pinned = getFeaturedArticles(1)[0];
+  const getArticlesByCategory = (category: Category) =>
+    getCategoryArticles(category).filter((article) => article.slug !== pinned?.slug);
+
   const nebraskaArticles = getArticlesByCategory("nebraska");
-  const [firstLightLead, ...firstLightPool] = nebraskaArticles;
+  const [firstLightLead, ...firstLightPool] = pinned ? [pinned, ...nebraskaArticles] : nebraskaArticles;
   const firstLightMedium = firstLightPool.slice(0, 2);
   const firstLightCompact = firstLightPool.slice(2, 5);
 
