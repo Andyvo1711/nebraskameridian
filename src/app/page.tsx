@@ -1,17 +1,9 @@
-import {
-  getArticlesByCategory,
-  getArticlesByLocation,
-  getLatestArticles,
-} from "@/lib/articles";
-import { getAllLocations } from "@/lib/locations";
-import { sortArticlesByDate } from "@/lib/dates";
+import { getArticlesByCategory } from "@/lib/articles";
 import type { Article } from "@/types/article";
 import HorizonSplash from "@/components/HorizonSplash";
 import HorizonStatement from "@/components/HorizonStatement";
 import FirstLight from "@/components/FirstLight";
-import AcrossTheLine from "@/components/AcrossTheLine";
 import PlatteSection from "@/components/PlatteSection";
-import CityCoordinates from "@/components/CityCoordinates";
 import Groundwork from "@/components/Groundwork";
 import ExchangeSection from "@/components/ExchangeSection";
 import OpenCountry from "@/components/OpenCountry";
@@ -22,34 +14,13 @@ import Longitude from "@/components/Longitude";
 import FullMeridian from "@/components/FullMeridian";
 import Newsletter from "@/components/Newsletter";
 
-const CITY_SLUGS = ["omaha", "lincoln", "bellevue", "grand-island", "kearney", "north-platte", "scottsbluff", "norfolk", "fremont", "hastings"];
-
-function getCityArticles(limit: number): Article[] {
-  const seen = new Set<string>();
-  const results: Article[] = [];
-  const byCity = CITY_SLUGS.map((city) => getArticlesByLocation(city));
-  const maxRounds = Math.max(0, ...byCity.map((articles) => articles.length));
-
-  for (let round = 0; round < maxRounds; round += 1) {
-    for (const articles of byCity) {
-      const article = articles[round];
-      if (article && !seen.has(article.slug)) {
-        seen.add(article.slug);
-        results.push(article);
-      }
-      if (results.length >= limit) return results;
-    }
-  }
-  return results;
-}
-
 export default function HomePage() {
-  const latest = getLatestArticles(8);
-  const [firstLightLead, ...firstLightPool] = latest;
+  // Every section draws only from its own category, so no story appears twice on the page.
+  const nebraskaArticles = getArticlesByCategory("nebraska");
+  const [firstLightLead, ...firstLightPool] = nebraskaArticles;
   const firstLightMedium = firstLightPool.slice(0, 2);
   const firstLightCompact = firstLightPool.slice(2, 5);
 
-  const nebraskaArticles = getArticlesByCategory("nebraska");
   const politicsArticles = getArticlesByCategory("politics");
   const businessArticles = getArticlesByCategory("business");
   const agricultureArticles = getArticlesByCategory("agriculture");
@@ -60,15 +31,6 @@ export default function HomePage() {
   const sportsArticles = getArticlesByCategory("sports");
   const cultureArticles = getArticlesByCategory("culture");
   const opinionArticles = getArticlesByCategory("opinion");
-
-  const regionalPool = sortArticlesByDate(getAllLocations()
-    .flatMap((location) => getArticlesByLocation(location.slug))
-    .filter((article, index, all) => all.findIndex((a) => a.slug === article.slug) === index));
-  const [routeFeatured, ...routeRest] = regionalPool.length > 0 ? regionalPool : nebraskaArticles;
-  const routeReports = routeRest.slice(0, 5);
-
-  const cityFeatures = sortArticlesByDate(getCityArticles(6));
-  const [cityFeatured, ...cityRest] = cityFeatures;
 
   const exchangeSupporting = [businessArticles[1], agricultureArticles[1], technologyArticles[1]].filter(
     (article): article is Article => Boolean(article)
@@ -90,16 +52,8 @@ export default function HomePage() {
         <FirstLight lead={firstLightLead} medium={firstLightMedium} compact={firstLightCompact} />
       ) : null}
 
-      {routeFeatured && routeReports.length > 0 ? (
-        <AcrossTheLine featured={routeFeatured} reports={routeReports} />
-      ) : null}
-
       {environmentArticles[0] && environmentArticles.length > 1 ? (
         <PlatteSection lead={environmentArticles[0]} notes={environmentArticles.slice(1, 4)} />
-      ) : null}
-
-      {cityFeatured && cityRest.length > 0 ? (
-        <CityCoordinates featured={cityFeatured} stories={cityRest.slice(0, 5)} />
       ) : null}
 
       {politicsArticles[0] && politicsArticles.length > 1 ? (
@@ -123,7 +77,7 @@ export default function HomePage() {
         <OpenCountry
           featured={travelArticles[0]}
           routes={travelArticles.slice(1, 4)}
-          fieldNotes={[...travelArticles.slice(4, 7), ...nebraskaArticles].slice(0, 4)}
+          fieldNotes={travelArticles.slice(4, 8)}
         />
       ) : null}
 

@@ -11,7 +11,7 @@ interface FirstLightProps {
 }
 
 function StoryNumber({ index }: { index: number }) {
-  return <span className="mono-label text-[11px] text-sunset">N {String(index).padStart(2, "0")}</span>;
+  return <span className="mono-label shrink-0 whitespace-nowrap pt-1 text-[11px] text-sunset">N {String(index).padStart(2, "0")}</span>;
 }
 
 export default function FirstLight({ lead, medium, compact }: FirstLightProps) {
