@@ -16,6 +16,8 @@ The pieces are familiar: it should be personal, not too specific, enjoyable and 
 
 The Go Nails E-Gift Card, a digital gift card for nail salons, fits them together.
 
+The year-end holidays are still months away, which leaves plenty of time to think about what the people you care about would truly enjoy.
+
 ## Personal Without Presuming
 
 The recipient selects their own beauty experience, so you never have to guess a shade or style.
