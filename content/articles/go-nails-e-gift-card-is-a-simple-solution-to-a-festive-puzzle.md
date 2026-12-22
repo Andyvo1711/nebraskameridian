@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Is a Simple Solution to a Festive Puzzle"
 slug: "go-nails-e-gift-card-is-a-simple-solution-to-a-festive-puzzle"
 excerpt: "The puzzle of what to give has a simple solution: a little time for beauty and self-care."
 category: "business"
-date: "2026-12-17"
+date: "2026-06-12"
 image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
